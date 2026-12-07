@@ -1,0 +1,9 @@
+threat,likelihood,impact,mitigation,owner
+Password attack on admin,4,5,MFA and lockout and alerts,IT operations
+Phishing of staff,4,4,Training and mail filter,CISO
+Web application flaw,3,5,Secure code and WAF,Developers
+Ransomware,3,5,Offline backup and patching,IT operations
+Insider bulk download,2,5,Least privilege and alerts,Data owner
+Vendor compromise,3,4,Contract clauses,CISO
+Denial of service,3,3,Rate limits,IT operations
+Lost device,3,2,Disk encryption,IT operations
